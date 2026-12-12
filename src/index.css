@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-navbar-arrive: navbar-arrive 520ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+  --animate-note-arrive: note-arrive 480ms ease 100ms both;
+  --animate-hero-arrive: hero-arrive 650ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+@keyframes navbar-arrive {
+  from { opacity: 0; transform: translateY(-13px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes note-arrive {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes hero-arrive {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f4f5f3; /* matches hero 1, so overscroll / first paint never flashes white */
+  color: #14171c;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

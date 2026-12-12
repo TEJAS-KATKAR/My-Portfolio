@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" fill="none">
+  <rect width="760" height="520" rx="18" fill="#EAE5F1"/>
+  <rect x="34" y="30" width="692" height="460" rx="14" fill="#FBFAFD"/>
+  <path d="M34 78h692" stroke="#E8E4ED"/>
+  <circle cx="59" cy="54" r="5" fill="#D4D0D9"/><circle cx="77" cy="54" r="5" fill="#D4D0D9"/><circle cx="95" cy="54" r="5" fill="#D4D0D9"/>
+  <rect x="58" y="102" width="45" height="45" rx="12" fill="#7864B7"/><path d="M72 113h15l7 7v16H72v-23Z" stroke="#FFF" stroke-width="2"/><path d="M87 113v8h7" stroke="#FFF" stroke-width="2"/>
+  <text x="115" y="130" fill="#302B3D" font-family="Arial,sans-serif" font-size="17" font-weight="700">NexDoc</text>
+  <rect x="58" y="166" width="156" height="286" rx="9" fill="#F2EFF8"/>
+  <text x="77" y="194" fill="#817B8F" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">LIBRARY</text>
+  <rect x="72" y="209" width="128" height="31" rx="6" fill="#E3DDF2"/><path d="M85 218h10v13H85zM88 215h7" stroke="#7864B7" stroke-width="1.5"/>
+  <text x="104" y="229" fill="#544C68" font-family="Arial,sans-serif" font-size="10">All documents</text>
+  <text x="83" y="267" fill="#777182" font-family="Arial,sans-serif" font-size="10">Recent</text><text x="83" y="295" fill="#777182" font-family="Arial,sans-serif" font-size="10">Favourites</text><text x="83" y="323" fill="#777182" font-family="Arial,sans-serif" font-size="10">Shared notes</text>
+  <rect x="236" y="102" width="283" height="350" rx="7" fill="#F5F3F8"/>
+  <rect x="273" y="124" width="209" height="307" rx="3" fill="#FFFFFF" stroke="#E3DFE9"/>
+  <rect x="295" y="151" width="107" height="9" rx="4" fill="#6E628E"/><rect x="295" y="173" width="165" height="5" rx="2.5" fill="#D8D4DF"/>
+  <rect x="295" y="188" width="160" height="5" rx="2.5" fill="#E0DDE5"/><rect x="295" y="203" width="171" height="5" rx="2.5" fill="#E0DDE5"/>
+  <rect x="295" y="228" width="164" height="74" rx="3" fill="#ECE8F4"/><path d="M310 283 342 251l24 20 20-17 57 29" stroke="#9C8CC5" stroke-width="2"/>
+  <rect x="295" y="320" width="165" height="5" rx="2.5" fill="#E0DDE5"/><rect x="295" y="335" width="153" height="5" rx="2.5" fill="#E0DDE5"/>
+  <rect x="535" y="102" width="165" height="350" rx="9" fill="#F4F1F8"/>
+  <circle cx="557" cy="127" r="10" fill="#E4DDF2"/><path d="m557 121 2 4 4 2-4 2-2 4-2-4-4-2 4-2 2-4Z" fill="#7967B0"/>
+  <text x="575" y="131" fill="#504662" font-family="Arial,sans-serif" font-size="11" font-weight="700">Document notes</text>
+  <rect x="552" y="153" width="130" height="68" rx="7" fill="#FFFFFF"/><rect x="564" y="166" width="75" height="5" rx="2.5" fill="#C9C2D6"/><rect x="564" y="179" width="104" height="5" rx="2.5" fill="#E0DCE7"/><rect x="564" y="192" width="91" height="5" rx="2.5" fill="#E0DCE7"/>
+  <rect x="552" y="233" width="130" height="107" rx="7" fill="#FFFFFF"/><text x="564" y="254" fill="#7864B7" font-family="Arial,sans-serif" font-size="9" font-weight="700">AI SUMMARY</text><rect x="564" y="267" width="105" height="5" rx="2.5" fill="#C9C2D6"/><rect x="564" y="280" width="93" height="5" rx="2.5" fill="#E0DCE7"/><rect x="564" y="293" width="101" height="5" rx="2.5" fill="#E0DCE7"/>
+</svg>
