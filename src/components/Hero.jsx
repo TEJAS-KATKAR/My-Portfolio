@@ -160,7 +160,7 @@ function Hero({ activeStyle, onStyleChange }) {
       The inner div puts the content back at the normal 1240px width.
     */
     <section
-      className="relative mx-[calc(var(--hero-pad)*-1)] mt-[clamp(18px,4vh,76px)] scroll-mt-8 overflow-x-clip"
+      className="relative mx-[calc(var(--hero-pad)*-1)] mt-[clamp(8px,0vh,76px)] scroll-mt-8 overflow-x-clip"
       style={{ '--hero-pad': 'clamp(20px,6vw,88px)' }}
       id="home"
       aria-label="Introduction"
@@ -199,14 +199,14 @@ function Hero({ activeStyle, onStyleChange }) {
                     <ArrowUpRight />
                   </a>
 
-                  <div className="relative mr-auto flex w-fit items-center gap-[10px] animate-note-arrive text-[#5b6068] max-sm:gap-[9px]">
-                    <p className="m-0 font-sans text-xs leading-[1.45]">
+                  <div className="relative mr-auto flex w-fit items-center gap-[10px] animate-note-arrive text-[#5b6068] max-sm:gap-[7px]">
+                    <p className="m-0 font-sans text-xs leading-[1.45] max-sm:text-[10px]">
                       <span className="font-bold text-[#14171c]">Want another introduction?</span>
                       <br />
                       This one can change too.
                     </p>
                     <button
-                      className="inline-flex items-center gap-[11px] rounded-full border border-[#14171c] bg-[#14171c] px-[15px] py-2.5 font-sans text-xs font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#2b3038] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#14b8a6]"
+                      className="inline-flex items-center gap-[11px] rounded-full border border-[#14171c] bg-[#14171c] px-[15px] py-2.5 font-sans text-xs font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#2b3038] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#14b8a6] max-sm:gap-2 max-sm:px-3 max-sm:py-2 max-sm:text-[10px]"
                       type="button"
                       onClick={() => onStyleChange(nextStyle)}
                       aria-label={`Switch hero style. Current style: ${content.name}`}
@@ -216,7 +216,7 @@ function Hero({ activeStyle, onStyleChange }) {
                     <span className="ml-0.5 text-[10px] font-bold tracking-[0.08em] text-[#5b6068] max-sm:hidden">
                       0{activeStyle + 1} / 03
                     </span>
-                    <span aria-hidden="true" className="text-5xl rotate-125">↶</span>
+                    <span aria-hidden="true" className="text-5xl rotate-125 max-sm:text-3xl">↶</span>
                   </div>
                 </div>
               </div>

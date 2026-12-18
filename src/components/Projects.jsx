@@ -320,15 +320,15 @@ function Projects() {
         </p>
       </div>
 
-      <div className="relative ml-auto mt-5 flex w-fit items-center gap-[13px] animate-note-arrive text-[#5b6068] max-sm:gap-[9px]">
+      <div className="relative ml-auto mt-5 flex w-fit items-center gap-[13px] animate-note-arrive text-[#5b6068] max-sm:gap-[7px]">
         <CurvedArrow onRight={false} />
-        <p className="m-0 font-sans text-xs leading-[1.45]">
+        <p className="m-0 font-sans text-xs leading-[1.45] max-sm:text-[10px]">
           <span className="font-bold text-[#14171c]">Want a different view?</span>
           <br />
           Switch the project layout.
         </p>
         <button
-          className={`inline-flex items-center gap-[11px] rounded-full border border-[#14171c] bg-[#14171c] px-[15px] py-2.5 font-sans text-xs font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#2b3038] ${focusRing}`}
+          className={`inline-flex items-center gap-[11px] rounded-full border border-[#14171c] bg-[#14171c] px-[15px] py-2.5 font-sans text-xs font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#2b3038] max-sm:gap-2 max-sm:px-3 max-sm:py-2 max-sm:text-[10px] ${focusRing}`}
           type="button"
           onClick={showNextView}
           aria-label={`Switch project layout. Current style: ${view.name}`}

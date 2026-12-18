@@ -130,15 +130,15 @@ function Navbar() {
         </nav>
       </div>
 
-      <div className="relative ml-auto mt-[2px] flex w-fit items-center gap-[13px] animate-note-arrive text-[#5b6068] max-sm:gap-[9px]">
-        <span aria-hidden="true" className="text-4xl rotate-200 -scale-x-100">⤺</span>
-        <p className="m-0 font-sans text-xs leading-[1.45]">
+      <div className="relative ml-auto mt-[2px] flex w-fit items-center gap-[13px] animate-note-arrive text-[#5b6068] max-sm:gap-[7px]">
+        <span aria-hidden="true" className="text-4xl rotate-200 -scale-x-100 max-sm:text-2xl">⤺</span>
+        <p className="m-0 font-sans text-xs leading-[1.45] max-sm:text-[10px]">
           <span className="font-bold text-[#14171c]">Not your style?</span>
           <br />
           Try another one.
         </p>
         <button
-          className="inline-flex items-center gap-[11px] rounded-full border border-[#14171c] bg-[#14171c] px-[15px] py-2.5 font-sans text-xs font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#2b3038] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#14b8a6]"
+          className="inline-flex items-center gap-[11px] rounded-full border border-[#14171c] bg-[#14171c] px-[15px] py-2.5 font-sans text-xs font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#2b3038] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#14b8a6] max-sm:gap-2 max-sm:px-3 max-sm:py-2 max-sm:text-[10px]"
           type="button"
           onClick={showNextStyle}
           aria-label={`Switch navbar style. Current style: ${currentStyle.name}`}

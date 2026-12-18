@@ -35,9 +35,9 @@ const chapters = [
     note: 'Completed through Coursera',
   },
   {
-    label: 'Looking for',
-    title: 'Internship or entry-level opportunities',
-    next: true,
+    label: 'Internships',
+    title: 'Net Tech India',
+    note: '2 Months , Thane',
   },
 ]
 
@@ -101,7 +101,7 @@ function About() {
         </div>
 
         {/* current chapter: glass card with a glowing top edge and a path line */}
-        <aside className="relative self-start rounded-2xl border mt-30 mr-10 border-white/70 bg-white/55 p-7 shadow-[0_20px_60px_-30px_rgba(20,23,28,0.25),inset_0_1px_0_rgba(255,255,255,0.9)] ring-1 ring-[#14171c]/5 backdrop-blur-xl max-sm:p-5">
+        <aside className="relative self-start rounded-2xl border mt-30 mr-10 border-white/70 bg-white/55 p-7 shadow-[0_20px_60px_-30px_rgba(20,23,28,0.25),inset_0_1px_0_rgba(255,255,255,0.9)] ring-1 ring-[#14171c]/5 backdrop-blur-xl max-sm:mt-0 max-sm:mb-0 max-sm:p-5">
           <span
             aria-hidden="true"
             className="absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-[var(--glow)] to-transparent"

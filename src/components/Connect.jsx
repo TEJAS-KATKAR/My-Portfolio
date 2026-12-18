@@ -159,14 +159,14 @@ function Connect() {
         </div>
       </div>
 
-      <div className="relative mr-auto mt-6 flex w-fit items-center gap-[10px] animate-note-arrive text-[#5b6068] max-sm:gap-[9px]">
-        <p className="m-0 font-sans text-xs leading-[1.45]">
+      <div className="relative mr-auto mt-6 flex w-fit items-center gap-[10px] animate-note-arrive text-[#5b6068] max-sm:gap-[7px]">
+        <p className="m-0 font-sans text-xs leading-[1.45] max-sm:text-[10px]">
           <span className="font-bold text-[#14171c]">Another way to say hello?</span>
           <br />
           Switch this section’s style.
         </p>
         <button
-          className={`inline-flex items-center gap-[11px] rounded-full border border-[#14171c] bg-[#14171c] px-[15px] py-2.5 font-sans text-xs font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#2b3038] ${focusRing}`}
+          className={`inline-flex items-center gap-[11px] rounded-full border border-[#14171c] bg-[#14171c] px-[15px] py-2.5 font-sans text-xs font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-[#2b3038] max-sm:gap-2 max-sm:px-3 max-sm:py-2 max-sm:text-[10px] ${focusRing}`}
           type="button"
           onClick={showNextStyle}
           aria-label={`Switch connect section style. Current style: ${style.name}`}
@@ -176,7 +176,7 @@ function Connect() {
         <span className="ml-0.5 text-[10px] font-bold tracking-[0.08em] text-[#5b6068] max-sm:hidden">
           0{activeStyle + 1} / 03
         </span>
-        <span aria-hidden="true" className="rotate-140 text-4xl">↶</span>
+        <span aria-hidden="true" className="rotate-140 text-4xl max-sm:text-2xl">↶</span>
       </div>
 
       <div className="mt-10 flex justify-between border-t border-[#14171c]/10 pt-4 text-xs text-[#5b6068] max-sm:mt-8 max-sm:flex-col max-sm:gap-2">
