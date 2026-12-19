@@ -4,6 +4,8 @@ import About from './components/About.jsx'
 import Technologies from './components/Technologies.jsx'
 import Projects from './components/Projects.jsx'
 import Connect from './components/Connect.jsx'
+import IntroModal from './components/IntroModel.jsx'
+
 import { useState } from 'react'
 
 // One theme per hero style: a base color (fades) + a soft teal glow (cross-fades).
@@ -35,6 +37,7 @@ function App() {
     <main
       className={`relative isolate min-h-screen px-[clamp(20px,6vw,88px)] py-[22px] text-[#14171c] transition-colors duration-700 max-sm:pt-[18px] ${pageThemes[heroStyle].bg}`}
     >
+      <IntroModal/>
       {/* glow layers: all mounted, only the active one is visible */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[900px]">
         {pageThemes.map((theme, index) => (
